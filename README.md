@@ -138,3 +138,7 @@ The console is hidden at runtime unless you pass `-console`.
 
 - Tablet configuration files and the bundled detector daemon (`OpenTabletDriver.CustomDaemon.exe`, built from OpenTabletDriver 0.6.7) come from [OpenTabletDriver](https://github.com/OpenTabletDriver/OpenTabletDriver), licensed under **LGPL-3.0**.
 - Built with [pygame](https://www.pygame.org/).
+
+## License
+
+[MIT](LICENSE) for the app itself. The OpenTabletDriver parts keep their own licence, [LGPL-3.0](LICENSE-OpenTabletDriver.txt).
